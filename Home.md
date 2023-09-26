@@ -1,4 +1,3 @@
-Welcome to the bugfish github page!  
-There is no documentation stored here!  
-  
-Take a look at https://bugfishtm.github.io
+Welcome to this repositories wiki!
+You can find the documentation at www.bugfish-github.de.
+Just search for the product entrie in the left navigation bar and you can see related informations and documentation web-pages!
